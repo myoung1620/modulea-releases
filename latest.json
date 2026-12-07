@@ -1,8 +1,8 @@
 {
-  "version": "1.5.20",
-  "build": "382",
-  "released": "2026-11-09",
-  "headline": "Trench: a plan set's PIPE SCHEDULE is now read as a table, not as profiles. On Cushwa the storm runs drop from 63 to 29 and follow the estimator's order. No other test job changes.",
-  "notes": "",
-  "download": "https://drive.google.com/drive/folders/1W1TL7rgEXtTbo8WZ6Axki5FibYQj7JEv"
+  "version": "1.5.21",
+  "build": "413",
+  "released": "2026-12-03",
+  "headline": "Trench: plan-only jobs (Rob Forsyth's New England sets) now run, the run waits for three setup answers, and a Review tab walks the open rows. Depths on every division still need an estimator's review.",
+  "notes": "https://drive.google.com/file/d/1omauR7djK-0l1t359fKPbWhtKM-jCK11/view",
+  "download": "https://drive.google.com/drive/folders/1vxB_tB1HKZYYHdYTkMwSRVTakuA-xiex"
 }
